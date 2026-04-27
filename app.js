@@ -2,8 +2,7 @@
   const parser = window.PropScanParser;
   const ai = window.PropScanAI;
   const history = window.PropScanHistory;
-  const profileMod = window.PropScanProfile;
-  const ui = window.PropScanUI;
+  const profileMod = window.PropScanProfile
   const ranking = window.PropScanRanking;
   const storage = window.PropScanStorage;
 
